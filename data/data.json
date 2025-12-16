@@ -1,0 +1,74 @@
+{
+    "documents": [
+        {
+            "doc": {
+                "doc_id": "eng_nlp_1.pdf",
+                "source_path": "Dokumenty/eng_nlp_1.pdf",
+                "metadata": [
+                    ["domain", "astronomy"]
+                ]
+            },
+            "page_map": [
+                [0, 0, 2065],
+                [1, 2067, 4686],
+                [2, 4688, 8375],
+                [3, 8377, 12376],
+                [4, 12378, 16237],
+                [5, 16239, 18427],
+                [6, 18429, 22055],
+                [7, 22057, 25419],
+                [8, 25421, 29310],
+                [9, 29312, 33014],
+                [10, 33016, 36652],
+                [11, 36654, 40351],
+                [12, 40353, 43905],
+                [13, 43907, 47879],
+                [14, 47881, 51730]
+            ],
+            "stats": [
+                ["pages", 15.0],
+                ["chars_in", 52602.0],
+                ["chars_after_heuristics", 51702.0],
+                ["header_lines_detected", 1.0],
+                ["footer_lines_detected", 0.0],
+                ["header_hits_removed", 14.0],
+                ["footer_hits_removed", 0.0],
+                ["chars_after_llm", 44934.0],
+                ["llm_truncated_input", 0.0]
+            ]
+        },
+        {
+            "doc": {
+                "doc_id": "eng_nlp_2.pdf",
+                "source_path": "Dokumenty/eng_nlp_2.pdf",
+                "metadata": [
+                    ["domain", "astronomy"]
+                ]
+            },
+            "page_map": [
+                [0, 0, 3827],
+                [1, 3829, 6834],
+                [2, 6836, 11916],
+                [3, 11918, 14579],
+                [4, 14581, 17205],
+                [5, 17207, 21774],
+                [6, 21776, 25903],
+                [7, 25905, 29520],
+                [8, 29522, 29652],
+                [9, 29654, 33181],
+                [10, 33183, 35645]
+            ],
+            "stats": [
+                ["pages", 11.0],
+                ["chars_in", 36037.0],
+                ["chars_after_heuristics", 35625.0],
+                ["header_lines_detected", 0.0],
+                ["footer_lines_detected", 0.0],
+                ["header_hits_removed", 0.0],
+                ["footer_hits_removed", 0.0],
+                ["chars_after_llm", 26432.0],
+                ["llm_truncated_input", 0.0]
+            ]
+        }
+    ]
+}
