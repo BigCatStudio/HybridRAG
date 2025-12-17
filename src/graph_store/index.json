@@ -1,0 +1,1364 @@
+{
+  "name_index": {
+    "cosmic microwave background": "c87459c146ac5642d37e4c6a62c5f4047007d664",
+    "cosmic microwave background observations": "c87459c146ac5642d37e4c6a62c5f4047007d664",
+    "large-scale structure": "bdd7868696cb79d7b7c4e9e4af92a11422f2b488",
+    "dark energy": "fb0c6bfc0a3dd3057f30923f39df959581bcf339",
+    "macho": "569959786920fb294f41e9f2ef5d2300f5cc2742",
+    "massive compact halo object (macho) class": "569959786920fb294f41e9f2ef5d2300f5cc2742",
+    "qcd axions": "4dd08d999fbda705ce2ed45ea4e287ff0e05f149",
+    "lyman-α forest": "e4278d03cb1e4b957077d94d91fb5722eb48a4b3",
+    "lyman-α": "e4278d03cb1e4b957077d94d91fb5722eb48a4b3",
+    "particle mass m ≳ 2 kev": "761fd7f9e442e566cebd08d0031b8a05aad9f0c7",
+    "m ≳ 2 kev": "761fd7f9e442e566cebd08d0031b8a05aad9f0c7",
+    "cross section per unit particle mass σ/m ≲ 1 cm²/g": "4608fb567fc3e194f86535321236ae6bab3caa6d",
+    "σ/m ≲ 1 cm²/g": "4608fb567fc3e194f86535321236ae6bab3caa6d",
+    "galaxy clusters": "f273e225289995368c78fd0022c404c70ea01e21",
+    "sdssj0946+1006": "43a184c2c055dcf725b9bcc8ba06201d5fb6fed1",
+    "dark-matter clump of mass ∼ 3 × 10⁹m⊙": "d34ca03607520a26869ed5bebf96361ac8496acd",
+    "∼ 3 × 10⁹m⊙": "d34ca03607520a26869ed5bebf96361ac8496acd",
+    "∼ 30 − 800 pc": "8c3c01313a3d4d02bcba517c07f74ef21cfb8a8c",
+    "half-light radii of ∼ 30 − 800 pc": "8c3c01313a3d4d02bcba517c07f74ef21cfb8a8c",
+    "contain ∼ 10⁶ − 10⁸m⊙ of dark matter": "1f67534c520b37a2090cf8da642b22db875dd41a",
+    "∼ 10⁶ − 10⁸m⊙": "1f67534c520b37a2090cf8da642b22db875dd41a",
+    "mass-to-light ratio ϒ1/2 ∼ 10 − 4000ϒ⊙": "78aed02d07a4989d86a6e12e284388df7d97b970",
+    "ϒ1/2 ∼ 10 − 4000ϒ⊙": "78aed02d07a4989d86a6e12e284388df7d97b970",
+    "primordial black hole": "7cfb2c36323d1f5948590b9a5e1cc3a02885797b",
+    "weakly-interacting massive particles (wimps)": "38f73312d93933bcc068e2c37e013e1533b9c45b",
+    "wimps": "a36a37024c9355c841c90d628a2a3e13fefd830d",
+    "m ∼ 100 gev": "6ced9a3d52e019a6688420c1d5a00f8fd312d6b3",
+    "particle masses near the weak scale (m ∼ 100 gev)": "6ced9a3d52e019a6688420c1d5a00f8fd312d6b3",
+    "σ_ann": "c2bc352a9688022d6441e49b33d35e0624efdae6",
+    "wimp annihilation cross section σ_ann": "c2bc352a9688022d6441e49b33d35e0624efdae6",
+    "neutralino": "93b44f19e2a39ac5bd1c9bb05e87938ce66e795d",
+    "ued photon": "7f48b7b23f9ac3580b1514a36753434e145a0a21",
+    "kaluza-klein (ued) photon": "7f48b7b23f9ac3580b1514a36753434e145a0a21",
+    "dark matter comprises ∼ 23% of the universe": "0d728eb0a02647dbbc1d283ee871a6753c7a4d26",
+    "∼ 23%": "0d728eb0a02647dbbc1d283ee871a6753c7a4d26",
+    "∼ 4%": "116c761f698e19a5db1fe303f3d9baec22cd239b",
+    "baryons constitute only about 4% of the total mass-energy density": "116c761f698e19a5db1fe303f3d9baec22cd239b",
+    "dark energy makes up ∼ 73% of the universe": "ceedb305b60df9597ba0712d632e85498f008b67",
+    "∼ 73%": "ceedb305b60df9597ba0712d632e85498f008b67",
+    "light (sub-kev-mass) particles": "8426ab9e81897f9520e6e099249f794e13bb1245",
+    "α and m": "13ae0281d332c186c48b08112e86aa2481b07711",
+    "strong-cp problem": "cdb6e703d9e7362fad9aa359f81e781bedfc465d",
+    "qcd lagrangian": "648b36c604722d5b591b4d18ca5ced23abfe9f00",
+    "quantum chromodynamics (qcd) lagrangian": "648b36c604722d5b591b4d18ca5ced23abfe9f00",
+    "electric dipole moment of the neutron": "bd2a1a67fd700ad997ba214ff3cd921a078e5818",
+    "neutron electric dipole moment": "bd2a1a67fd700ad997ba214ff3cd921a078e5818",
+    "coefficient": "b93b9ab839b137fd520d7be88188167d893a6cdd",
+    "coefficient for this term": "b93b9ab839b137fd520d7be88188167d893a6cdd",
+    "peccei-quinn solution": "440715087df27f3d21b0c6e20b930fea1e577977",
+    "peccei-quinn": "440715087df27f3d21b0c6e20b930fea1e577977",
+    "pseudo-nambu-goldstone bosons": "06bd5c36ec4e82877926ecd1405ca818b19592d9",
+    "non-thermal coherent oscillations": "8b9c5535be4e5e722afa69e0b440f41892610cad",
+    "light (∼ 10µev)": "f424672eb1d15bc646165cbd404f9f6bec5acc93",
+    "mass ∼ 10µev": "f424672eb1d15bc646165cbd404f9f6bec5acc93",
+    "neutralinos": "e42d10800e3b452d9a63829643c19af5171c5e6f",
+    "supersymmetric neutralinos": "e42d10800e3b452d9a63829643c19af5171c5e6f",
+    "graviton": "0b5ea08133dafb6150d1165c2f630a23838d2b18",
+    "nlsp": "4904d8e9e9854780b6575acd00deded7f609f175",
+    "next-lightest supersymmetric particle (nlsp)": "4904d8e9e9854780b6575acd00deded7f609f175",
+    "superwimp": "5073614fe8b4fc8f242d9963bb77eaf2a9f779f4",
+    "“superwimp”": "5073614fe8b4fc8f242d9963bb77eaf2a9f779f4",
+    "primordial density perturbations": "0f7e537ec34929fdbe8af4ab5c7b0d01488ecfb8",
+    "νe,νµ,ντ": "121e5bb75d76b42a7d90d9c97ccb51a74455fb27",
+    "electroweak, or active, neutrinos": "121e5bb75d76b42a7d90d9c97ccb51a74455fb27",
+    "active neutrinos": "121e5bb75d76b42a7d90d9c97ccb51a74455fb27",
+    "smaller-scale structure": "dfbab6cadb2f7477e015c3ca4b5f4a48d5d35f30",
+    "small-scale structure": "dfbab6cadb2f7477e015c3ca4b5f4a48d5d35f30",
+    "small-scale structure observations": "dfbab6cadb2f7477e015c3ca4b5f4a48d5d35f30",
+    "x-rays from galaxies": "01d6d32b390818e2dd6d181a71fbabd6cbe91c2e",
+    "dodelson-widrow neutrinos": "34e46b277cb282cd1e991c187d5765e52dd7ccbc",
+    "born with no momentum": "db9967608aa679bf7a506b3d43e1a018b62cf848",
+    "masses ≲ kev": "1c8887c3444bff59e003dade8c6832886640f955",
+    "born out of decays at relatively high momentum": "bb2085b1a65490cb1d805dbf898acbecf64f957a",
+    "electroweakly interacting": "4b5b1c31285417a69b064e855360bba867fdcf71",
+    "small decay probability to an active neutrino and a photon": "4079f34bb977d0d4226076ebee856be1936baa8c",
+    "standard model": "3c8de6159889493c8843188d9c8960ada8a3a322",
+    "supersymmetry": "c28279727886dad6472998a652767d22e3726f95",
+    "mssm": "205f4bd175706a254c30e84e665a53687d226071",
+    "the simplest supersymmetric extension to the standard model": "205f4bd175706a254c30e84e665a53687d226071",
+    "dark matter": "16046fa09dc2469dc21c5a2ed3eb7a5ad69a4d9f",
+    "dark-matter": "03afbf935dc7050d0ee558ebb9dd235271753013",
+    "dark photons": "9b45ba3bcc1f73a9295315301273c2ca17f9effc",
+    "squarks": "db179bc279bccb2221b9d80d42ab350fb9b03ff7",
+    "gluinos": "40b73572c971cb1d85ba11b61f81c4e902014b16",
+    "quarks": "0436a3f5e0d23bc7069d5b08bb4a19cb67a12045",
+    "gluons": "8aceb694dd412b9ac742fbda7f37b62622dfe46f",
+    "missing energy": "3f864510623889fd193930c8264397ea95d7a8ea",
+    "large hadron collider": "2cb171b3c8c025eb5f74371cf5acc68930b721ca",
+    "lhc": "89eb44c8bedf9cb06b94e64690351f1e9999a3be",
+    "produce dark-matter particles using standard-model particles": "c4fff08e3f9ca3ea9a33b802de69c24ca0ae7078",
+    "hidden sectors": "da2996bc24aa4aed324b3c11b41161fa4f75743a",
+    "dark sectors": "da2996bc24aa4aed324b3c11b41161fa4f75743a",
+    "dama/libra": "12ca2fa033e1d0f45f98b4469f53aec19fcd45b4",
+    "cresst": "73a86a3564b3111c514bfe719466db05a6f3bdd2",
+    "cogent": "6282367752b4e42b764b70db9208b422caeef0ae",
+    "dm-ice": "0a95442a8d5d3168eedd201b44db4d34279d4f94",
+    "dm-ice collaboration": "0a95442a8d5d3168eedd201b44db4d34279d4f94",
+    "icecube neutrino observatory": "4acc3c254fa030bcfc4d91911af957c821833ab0",
+    "xenon100": "014e00721af3353a3066cea8ae3f137efc1989b9",
+    "cdms-ii": "dc0f013160e37b5e23d0fa3a696925c31f9a5528",
+    "coupp": "82604ee61bb95aeeec9c9bcf22ab957a63f68f2f",
+    "fermi gamma-ray space telescope": "089998e92713fa0c20c5375216664f22fbfec71b",
+    "fermi": "b2c7bce9cc8adf6f009163b752e7eca7569961a8",
+    "h.e.s.s. telescope": "57db73b0e0b116371144698d9280e4a4f81778ad",
+    "h.e.s.s.": "57db73b0e0b116371144698d9280e4a4f81778ad",
+    "axions": "47e22caf68d3db9a9d517b7be1ae7003901e8676",
+    "qcd axion": "47e22caf68d3db9a9d517b7be1ae7003901e8676",
+    "admx": "f1e4ce6ff50fda90f30466e0cdc6980fda9426f0",
+    "apex": "a91ddf936a0d1934b200c165090a9940d60c8710",
+    "sloan digital sky survey": "225163679c6b102e18aa471d2a0a881657916c49",
+    "sdss": "225163679c6b102e18aa471d2a0a881657916c49",
+    "wimp model space": "6a76a1cf9180e5146eb7ffc96bb5a67ee9bf44ef",
+    "wimp parameter space": "6a76a1cf9180e5146eb7ffc96bb5a67ee9bf44ef",
+    "the milky way dwarf galaxies": "4709e554486c9d0b46d08126835bdc48102e6204",
+    "milky way dwarf galaxies": "4709e554486c9d0b46d08126835bdc48102e6204",
+    "milky way halo": "5c44e171ec7b522c576aca1217ec66c727c667e2",
+    "sun": "542bd992c6774d884cc2ce19b4e4e879d1e2adc5",
+    "the sun": "542bd992c6774d884cc2ce19b4e4e879d1e2adc5",
+    "dark-matter subhalos": "1c78832754ec2b2110b21f3b9134bae8a25e6394",
+    "subhalos": "1c78832754ec2b2110b21f3b9134bae8a25e6394",
+    "omega explorer mission concept": "54274ac6a7ae556a2c7a0f86c1a4939143c90f8d",
+    "omega": "549baad3f8ab19751f6bde03b1ea66cfd8f3b2a6",
+    "gamma-ray flux limits": "70ac9ff21951ed13a6035e3d0807b9f459d4a060",
+    "gravitinos": "ee4c12fa4d26a4d44b7807e263a6702a197ad81c",
+    "the gravitino": "ee4c12fa4d26a4d44b7807e263a6702a197ad81c",
+    "sterile neutrinos": "0d898e337eabbbfb883d48652cbd570a786dbbf4",
+    "light arrival-time anomalies": "86cdbf08b5a5330ea942b44c605394de92ef600c",
+    "magnification and light arrival-time anomalies": "86cdbf08b5a5330ea942b44c605394de92ef600c",
+    "gamma-ray annihilation in the milky way halo": "7613c1e05b9e30abad12b7f92d8ac5d3207df740",
+    "annihilation rate": "4190fb5a5751079cbfe8515d9049ac1877effc79",
+    "a light hidden-sector gauge boson that mixes with photons": "31db8ca352176f9cdb36449d77a35552b701d300",
+    "decaying dark matter": "c6960dbeb775d773117df602126812fe4a8d1d17",
+    "dark-matter physics": "1d7b03193a4a9322ff881d8eb58698870ccbbf61",
+    "astronomical observables": "ca79cbcc2ed8384df2757a7b04e434eae5e3b3cf",
+    "galaxy evolution": "bbf9cbc2338a62a38ec91c38b9bc971f002f6923",
+    "dark-matter halos": "939558728593e0c28650ca16cbdadb460e6eecd4",
+    "matter power spectrum": "05e3736efed6d2328c55e5f665b9e97c9841aa73",
+    "measures of the matter power spectrum": "05e3736efed6d2328c55e5f665b9e97c9841aa73",
+    "dark-matter-only simulations": "7f12c692d346796940d3d50f25fc577fe800939d",
+    "galaxy physics in the codes": "1da670c7e760f1aad43e776e41177da2225099ba",
+    "giant-molecular-cloud-sized regions": "5e650d0f2acdcd7cfbd4c5ae62f7efb3c97d3a33",
+    "dark-matter-halo morphologies": "1df4d4c1d16c1ce58c1b54b1c3ffee1bf50c8198",
+    "galaxy properties": "ee5ad17d5bc07af775430519c15ae13cd440c313",
+    "individual dwarf galaxies": "ca4767e963bc4d24d7bc933c41d8f40ebfa685e3",
+    "predictions": "624b1e5d5fd2a0cf380c4a6749f3615d9d6edc94",
+    "dark-matter-halo evolution": "c0c0af7a463eb8e86528f0a93bf84e6ff3865c6d",
+    "direct-detection experiments": "df146ab0053c50c6f05aee44391ec95bb46dbaac",
+    "neutrino telescopes": "f1f74f0707ecb6923fb419a3dd1b29131085e686",
+    "gamma-ray telescopes": "ccb1b5b30bbd8078667f7ddbcb61e4b69181cf9c",
+    "giant galaxy surveys": "c4f786f14114bbe575c1c93d1decfb11fc7a439c",
+    "anomalous scale-dependent growth of structure": "272b767feaab47c1e5c98bad88ddec9ba3a8d3be",
+    "dark matter is unstable": "605b68dee5092f234305442f1ef541388212c510",
+    "wimp": "d491096c238a84da0c7f717725c0914ac0fe952b",
+    "conventional wimp model": "d491096c238a84da0c7f717725c0914ac0fe952b",
+    "the observatory for multi-epoch gravitational lens astrophysics": "549baad3f8ab19751f6bde03b1ea66cfd8f3b2a6",
+    "suppressed subhalo mass function in lens galaxies": "9d6580b0e1d11c787209cff91eecca261db5374f",
+    "self-interaction in a hidden-sector model": "8747f563271ce7fc85351c52e11b5fba0e15e737",
+    "the largest scales of the universe": "b0f5757ab8b993bac796a75acce51dfaf6ee9b18",
+    "cdm": "5f4e7f2ebcb7ba12776865f03618912d550bbc4d",
+    "stable cdm": "5f4e7f2ebcb7ba12776865f03618912d550bbc4d",
+    "cored dark-matter halos": "3af02e6a169b132aedb8012d587dae66b8b0d31c",
+    "dark-matter halos ... look somewhat cored": "3af02e6a169b132aedb8012d587dae66b8b0d31c",
+    "astronomical observations": "5c4bab5a4f9da130f2226bc7495721b9c4882936",
+    "new, massive, neutral particle at the lhc (stability and whether it is all the dark matter)": "7962153bb02a9e9055e5314ddd2098e0c4d148df",
+    "stellar black holes": "17ce7046628fb4c69b1bd1718c5d22dc8cbee843",
+    "the dwarf galaxy ngc 4395": "a589b314a157b6bd9146ec4d8cf920a66e9d3369",
+    "ngc 4395": "a589b314a157b6bd9146ec4d8cf920a66e9d3369",
+    "the milky way": "7dd5a4f4a313d1a930e181c2eeb507b28effe53e",
+    "these first proto-galaxies": "f36c915b676a4a77967adf46f538135e3975c0f6",
+    "first proto-galaxies": "f36c915b676a4a77967adf46f538135e3975c0f6",
+    "the first proto-galaxies": "f36c915b676a4a77967adf46f538135e3975c0f6",
+    "in the standard picture": "11deb6fff22f27743623c83583a3fd1645afb972",
+    "the standard picture": "11deb6fff22f27743623c83583a3fd1645afb972",
+    "cold dark matter": "002e52651774cec33473c43cd2442e7d206242c7",
+    "baryons": "7676a4f572413e57e9fa555fab22dc9302106f5e",
+    "molecular hydrogen": "82b8254116652f73dcbcd81f652dafc1d12ff309",
+    "slow subsonic contraction of the gas cloud": "daef299dc48273021025ec8370068dc5e7c3a9b4",
+    "the slow subsonic contraction of the gas cloud": "daef299dc48273021025ec8370068dc5e7c3a9b4",
+    "tens of millions to a few billion m⊙": "2b4e28209644432aba30a7096aa25801e521fe53",
+    "masses in the range of tens of millions to a few billion m⊙": "2b4e28209644432aba30a7096aa25801e521fe53",
+    "a few hundred thousand m⊙": "0b7b79147a2f7a6353b3e6e951d04135fa561c9c",
+    "roughly 10 m⊙ and above": "50bdfe475cfc56beeca2c3859457f6c1262190f9",
+    "roughly 250 m⊙": "b9498c3fb732c9977f5de6f6dc6683776c1b2838",
+    "a mbh of ~100 m⊙": "d1b7d7dcf6b09ce10862e1c6e5f132c1838f05b0",
+    "~100 m⊙": "d1b7d7dcf6b09ce10862e1c6e5f132c1838f05b0",
+    "up to a 15% level": "ad81911ecc5b130bfb004530015ad1ccf892bd06",
+    "baryons contributing up to a 15% level": "ad81911ecc5b130bfb004530015ad1ccf892bd06",
+    "the first stars": "debc86aebea17e2508b27a957d33f705241f86ec",
+    "the first generation of stars": "debc86aebea17e2508b27a957d33f705241f86ec",
+    "their host galaxies": "0b380f9780edc121b77eefc424e4d03b11079c02",
+    "galaxies": "d9af03312cd496637eee4089c58886cb6700a9a6",
+    "proto-galaxies": "96d7fd5fc5e79ce562ece59411964e9db35b11ac",
+    "gaseous component": "262529a3a1fc0931d45bdc8a850cd58b67fce137",
+    "gas": "164a683a6b6763e9c23fb78695a8b5d8043bbe02",
+    "rotational support": "838bca2896be68d357c7227fad600eb9323b4573",
+    "gas instabilities": "9d7f3631ab696f06dfcf454e0e5023519ea8ecfa",
+    "gravitational instabilities": "9d7f3631ab696f06dfcf454e0e5023519ea8ecfa",
+    "mbh seed": "08d7dd566f5cac72ee3861a1fd70d39fb97a19a1",
+    "seed": "08d7dd566f5cac72ee3861a1fd70d39fb97a19a1",
+    "supermassive star": "09f968250d3c7e69bdd656bbe213f4e509f08cd7",
+    "~2 million years": "7bc3fb28e93450b8690f010ebb0a90348cc3a0e1",
+    "thermonuclear time scale": "7bc3fb28e93450b8690f010ebb0a90348cc3a0e1",
+    "black hole of a few tens of m⊙": "ca3b0751c5ee3ead2e7fa03011336ed83428e328",
+    "quasi-star": "dfacbabf076f9c873eabc6066c3f307c5912c6c0",
+    "stellar dynamical instabilities": "347de1eca9e63f4d91dfde9ddcb97fefb967c063",
+    "dense stellar cluster": "d9e54e69a1676b12515d643577ce5aba820c1193",
+    "star-star collisions": "249c8335786ccf9e4b79ae051cf7d2f35fe629f4",
+    "very massive star": "ec2eb39e8d1c89c077f6b55b9eae1ce6598ad0d7",
+    "content of heavy elements": "2d8374cf3c6b304a484ed0485e4b5094f93e00fb",
+    "metals": "2d8374cf3c6b304a484ed0485e4b5094f93e00fb",
+    "heavy elements": "2d8374cf3c6b304a484ed0485e4b5094f93e00fb",
+    "gravitational wave instruments": "23f8dc0f2b14d30c8f47bcf72edb6b155e121d22",
+    "millihertz frequencies": "40eb6f807b7538ef7d87251d0cfab0b7eb10820d",
+    "first mbhs": "f3a83bc48f0cb55c065b0afede1ccc8d4fb6a8fb",
+    "first mbhs in the early universe": "f3a83bc48f0cb55c065b0afede1ccc8d4fb6a8fb",
+    "lowest-mass mbhs": "6488596a9020934b6c8dd776912a7589e8f97e0b",
+    "gas accumulation": "ff282751198751f04900361494037aef107ac95e",
+    "core collapse": "747f8b833323e4680bd54d2c9b4665ca2639c641",
+    "black hole of up to 10% of the mass of the quasi-star": "d1ab293b90020cadc400997d9d0af582367e6e2f",
+    "central region": "c92d23591b579cbd4c75180d55601b7da42afc0c",
+    "very massive star losing most of its mass in powerful winds": "1c3d9ff820fa5ae33c0999334e24e6f527d84d12",
+    "ulas j1120+0641": "dd575c322a36f2244077600a43ff56d48ad20cbb",
+    "eddington limit": "431b1ac4d8741a7da2a7b19d6f554370e409ce0c",
+    "eddington luminosity": "431b1ac4d8741a7da2a7b19d6f554370e409ce0c",
+    "critical luminosity": "431b1ac4d8741a7da2a7b19d6f554370e409ce0c",
+    "canada-france high-redshift quasar survey": "467e96c0553e177a2f1dc2ecb4b4c34505c5d0b7",
+    "cold molecular gas": "cd76b42a0f6126730c0dfa2084b9da2f4154d342",
+    "submillimeter wavelengths": "655b30892c1c015b9a040bd0b5106f5cdbbaf896",
+    "near-infrared part of the spectrum": "948ec3e369b63c4306327ca8ebb87f2d5eda490c",
+    "accretion": "055d07ccf46f565b0e5948e57822a8f4c6328c04",
+    "mbh feedback": "962ea98abed9f1cd4169703d152aed54c600ae6c",
+    "feedback effects from stars and the quasar": "962ea98abed9f1cd4169703d152aed54c600ae6c",
+    "recent simulations": "b8f77e88862e2503c10bd85d7118c6c30132fa5a",
+    "the rarest and highest peaks of the cosmic density field": "c5083834866f61a437743a3f2a34e740443a6d56",
+    "highest peaks of the cosmic density field": "c5083834866f61a437743a3f2a34e740443a6d56",
+    "maximum growth of mbhs": "270a028ff91cd1346c382c1ba9ccf2100b431c33",
+    "the constraints": "82951e5dc229134d61acd41981a5a3b4e0260eac",
+    "luminosity": "c383a35744ea572235bd7b0d4c553b1de6b2c9b5",
+    "mass of 2 billion m⊙": "54cea48b88ba8f98967237791d16bc06eab20308",
+    "12.9 billion years": "71220760e6d9d90faf4c19c4f559df5f32c39f9a",
+    "mbh powering ulas j1120+0641": "7ba73c28f72434547b226108ef2933b90cbdca5a",
+    "luminous, accreting mbhs": "79f379f8f9729dfafe3566a949bacb350c01c584",
+    "gas is pushed away": "7a3f1e2421f340d315235879fdcc3d9994f0433c",
+    "simulations and studies that focus on the detailed physics of feedback near the mbh": "8bfc36667dd97e52a020a71b44fd4e2901f40832",
+    "mbh feedback strongly affects the gas supply": "9deda3bad3cf99b384db8a258b9378d00c2b4634",
+    "massive black holes": "bdf08cad52fe777b1e1c91c49cea945e81312d8f",
+    "mbhs": "bdf08cad52fe777b1e1c91c49cea945e81312d8f",
+    "super-eddington flows": "9e0a83f258f186a1ec39694f25f3fd008505ceeb",
+    "super-eddington rates": "9e0a83f258f186a1ec39694f25f3fd008505ceeb",
+    "super-eddington": "9e0a83f258f186a1ec39694f25f3fd008505ceeb",
+    "jets": "159d52ee15790effbb9c56dc03e0a3558ebc6ac2",
+    "collimated jets": "159d52ee15790effbb9c56dc03e0a3558ebc6ac2",
+    "winds": "0a90bc5bdd7316d6c9c934835d98a7a64e304467",
+    "centers of today's galaxies": "705f94d020a0b26f9153345e118ad2ae51f48d03",
+    "centers of today’s galaxies": "705f94d020a0b26f9153345e118ad2ae51f48d03",
+    "10^7 to 10^9 m⊙": "3f71fa5e9d36aa95a0cd9fc3a950ad83cf734b45",
+    "mass range of 10^7 to 10^9 m⊙": "3f71fa5e9d36aa95a0cd9fc3a950ad83cf734b45",
+    "weighing about 1/1000 of the host galaxy bulge": "69c37e730c274315d05c09b0f8291c2bd0192be0",
+    "1/1000 of the host galaxy bulge": "69c37e730c274315d05c09b0f8291c2bd0192be0",
+    "sample of about 65 galaxies": "d82777818377cc842540c3a2d92ee29d78c931db",
+    "about 65 galaxies": "d82777818377cc842540c3a2d92ee29d78c931db",
+    "galaxy merger": "4446faa3acc86d0dc6281ce7a4c7186becb815f9",
+    "merger between two similar size galaxies": "4446faa3acc86d0dc6281ce7a4c7186becb815f9",
+    "bulge formation": "7a0df4dc75907365ed75d2f0aaa0bafe71189d94",
+    "formation of galaxy bulges": "7a0df4dc75907365ed75d2f0aaa0bafe71189d94",
+    "dark matter halo": "4ac6b830537a43163f79e51a5fb1515f4f43565e",
+    "halo": "4ac6b830537a43163f79e51a5fb1515f4f43565e",
+    "dynamics of gas and stars": "ef3f25d5b8a81ed7dd1d4e4c90fdbb49cde16fa2",
+    "mbh growth rate": "0006118a52c8d59124037de9d871ba7c00d89427",
+    "growth rate": "0006118a52c8d59124037de9d871ba7c00d89427",
+    "velocity dispersion": "f990af89971367dc2f6a35bbdc32209d20639d71",
+    "binding energy of the galaxy": "87e6c401403ec1f5e7acc7d7649ec68295f6582a",
+    "number of globular clusters": "9ba5b1661fc8e3fdae589616648b948a8645f05f",
+    "cosmic downsizing": "78b241061552e99058b688507c0fc2f5984a7a1b",
+    "radiation trapped by the gas": "c835a12bfa9bff37d8940f526b3abe35ffc792cb",
+    "excess radiation trapped by the gas": "c835a12bfa9bff37d8940f526b3abe35ffc792cb",
+    "today’s mbh population explained with relatively modest accretion rates": "8c6d9848c22fdd205d08d774a5b74622ec8c4e5d",
+    "bulges": "05f6fd9063fae0b8cf9893aaa70ddf8159c2728e",
+    "frequency of galaxy mergers": "016c87fd24d513dd0c7d8b90b2cc27ff4ed4e7d3",
+    "galaxy": "7208ae3408722135e7c9e2e966b74773bba25ae1",
+    "hosts": "7208ae3408722135e7c9e2e966b74773bba25ae1",
+    "host galaxy": "7208ae3408722135e7c9e2e966b74773bba25ae1",
+    "feedback from active galactic nuclei": "a62540942b5db9e945e3da2eda1637685cc0dc11",
+    "feedback": "a62540942b5db9e945e3da2eda1637685cc0dc11",
+    "radiative and kinetic energy": "f65efd4f35a19848dd7de0b1c1d189027cb55e60",
+    "star formation": "dd2e2b9e76e91384e71b7d429ad696f51bb284b2",
+    "mbh-regulated hypothesis": "1acdef00c8f11d694f29b1f84c9e68d6f4687986",
+    "galaxy-regulated hypothesis": "0c8c7980812721fd9ac92638290c898673c1b988",
+    "theoretical models": "6377bcc84f962648f4654bf4fd7774375d82d5ef",
+    "mergers": "20accd058e461c32fc9e72494da5b0e922bc7623",
+    "galaxy mergers": "20accd058e461c32fc9e72494da5b0e922bc7623",
+    "bulge": "ca9267b6c0ce1f63b39cac83a09ee1e86e74a735",
+    "global black hole growth rate": "ce49f62b968ef76ea836d9778a7f5789b1526f17",
+    "cosmic star formation rate": "f92026a5831ae7a8db7acd9aac4153d89082f422",
+    "moderate nuclear activity": "aa17c27a5f03a9f354c1ced00c0accf973ddef44",
+    "normal star-forming galaxies": "6b0306edf906fb883ebecf8905c6caa208e95e4f",
+    "internal dynamical instabilities": "5d47498e3d02f537fe5d4011b87a57ace5716ff4",
+    "discs": "f9fdff7980074ebf587816d49f48baeb828885fa",
+    "galaxy discs": "f9fdff7980074ebf587816d49f48baeb828885fa",
+    "filaments in the cosmic web": "2c91dc83d9acdc2b0b534990256d0a43789271d5",
+    "filaments": "2c91dc83d9acdc2b0b534990256d0a43789271d5",
+    "quasar": "a6a586f38c7ee85e960272e9cf9c20c37aa10354",
+    "total stellar mass": "514cb9267b633639ffd4799797f152b48b99a7f1",
+    "limiting mass": "61b7911cd3e997b6b4b4a45fe858845668c90ce6",
+    "mass": "61b7911cd3e997b6b4b4a45fe858845668c90ce6",
+    "limiting luminosity": "c383a35744ea572235bd7b0d4c553b1de6b2c9b5",
+    "black hole dominance": "4f1633c4fac77f4c5691b6fd32667b8625187bba",
+    "idealized simulations of galaxy mergers": "96852af04c929b7065dbda1e7873dbb17b954113",
+    "simulations of galaxy mergers": "96852af04c929b7065dbda1e7873dbb17b954113",
+    "idealized simulations": "96852af04c929b7065dbda1e7873dbb17b954113",
+    "large-scale structure of the universe": "bdd7868696cb79d7b7c4e9e4af92a11422f2b488",
+    "sub-light-year scales": "a4e3be13adb6f13914c5910f690fe62805960c60",
+    "time scales over which feeding and feedback occur": "642ff88309326c96ac3fca1ea8e1f8a94b37ff2a",
+    "time scales": "642ff88309326c96ac3fca1ea8e1f8a94b37ff2a",
+    "hubble time": "806a6853f559144d8198e91f3995336b5ec15c8e",
+    "powerful feedback": "29ab09875ca4a7d4d04f60fffd7f7e82461551f9",
+    "mbh activity": "f9be10b24a5bfb4715e7aa8f0c152d120dff6b5d",
+    "mbhs in distant active galactic nuclei": "4a9071d077e37e9bf2a8213f500f7c6af9068e3b",
+    "relationship between mbh and total stellar mass in faraway galaxies": "2ea56d7327fc64856d5da51606076cd4d85542c7",
+    "correlation between mbhs and bulges": "8a44dd83030b59febb9d1cceff3515e2833f4915",
+    "measuring bulge or galaxy mass": "3000261150278dfa2b7ab148c5564c004c1d904f",
+    "hubble space telescope": "125559b5cd57878ba0c05f17e48a0c9f98335ad4",
+    "chandra": "3f5c02f3bb4987a63fcc517a5453760ff48ca540",
+    "xmm-newton": "efc9284ca6e9b1602ad25d5dc17d8db21ad0b94a",
+    "x-ray multi-mirror mission–newton": "efc9284ca6e9b1602ad25d5dc17d8db21ad0b94a",
+    "newton": "efc9284ca6e9b1602ad25d5dc17d8db21ad0b94a",
+    "swift": "6027e6e7e022c46a62c25a313b6c7a7bd4992c59",
+    "expanded very large array": "d4051768ecfcad98216b8958711cf02b97832075",
+    "alma": "bf6a851155924b7eb0e8d1c2c4e657d027ed6526",
+    "atacama large millimeter array": "bf6a851155924b7eb0e8d1c2c4e657d027ed6526",
+    "euclid": "7dae5fd62c380cd1ac297dbf3367eb5dcaf81946",
+    "james webb space telescope": "9c1b3cb633476a0bfce8b2b390ddcd8615e7c768",
+    "jwst": "9c1b3cb633476a0bfce8b2b390ddcd8615e7c768",
+    "ngc 4258": "289bdf92a7ad06abe24bf70f34d0bd2171668e47",
+    "keplerian potential": "4d88cc4f4cca8f8cbfda1a20e31865d427cf7deb",
+    "dark mass of 4 million solar masses": "485e72a30f042023c7eb5351cecafb150f54a1e5",
+    "proper motions": "837fc887fbf23b2b0145de1953ff18293a8205b6",
+    "proper motions of single stars": "837fc887fbf23b2b0145de1953ff18293a8205b6",
+    "stellar dynamical measurements": "f6380a06787b5e2e49d3bee16908c1826b27272c",
+    "direct gas dynamical measurements": "1bb91b0d92930cadf9e05a9e1ad979c6881d1b25",
+    "gas dynamical measurements": "1bb91b0d92930cadf9e05a9e1ad979c6881d1b25",
+    "water masers": "cfcead5fb8ca3750888311bce031664e096e35bc",
+    "masers": "cfcead5fb8ca3750888311bce031664e096e35bc",
+    "accretion discs": "5706b1cdf7b5e38fc6bb9fad66b2393418d0bb3f",
+    "accretion disk": "5706b1cdf7b5e38fc6bb9fad66b2393418d0bb3f",
+    "m(r)": "f6a5988766ffa9c736bb2bf45bccb0ee022475e8",
+    "interplay between star formation and mbh feeding": "9e8e8b7581b0d98f333838c58d98b482ddf9d332",
+    "orbits": "d48b2d88e46af500d998ce8e0ab379d2e4b2f4e2",
+    "measures of rotation of water masers": "2d4b3c6bbdc8e3406f5103f94da56dc8fa55a3aa",
+    "active galactic nuclei": "7556d0fcfee4cdfc17e9c0e162a37b8498a94570",
+    "agn": "7556d0fcfee4cdfc17e9c0e162a37b8498a94570",
+    "broad emission lines": "1027024ea33af0bc1928dcfe45215ef1e480cdcb",
+    "broad line region": "67abb0c6d22f64c85a126211510e1bcf989c6cd3",
+    "massive dark object": "de67cdc6803b050b797d4ce60179b8724d015215",
+    "black holes": "de67cdc6803b050b797d4ce60179b8724d015215",
+    "black hole": "de67cdc6803b050b797d4ce60179b8724d015215",
+    "mbh": "de67cdc6803b050b797d4ce60179b8724d015215",
+    "massive black hole": "de67cdc6803b050b797d4ce60179b8724d015215",
+    "reverberation mapping": "ebef783a7fd233b894c06ee6c683ef2d8e8500af",
+    "size, r": "b2c99c6dca728b906c9b71a4de252a3150dc5d8b",
+    "rotation speed, v": "09fbb56171439ed0616938284037d313fcdfb4d4",
+    "width of emission lines": "5be4ce27540db49fbd77f943bce4b78916fe53d8",
+    "doppler shift": "3a1d7e85e93b930cac864e630583873f64ed41d0",
+    "inflows": "e816d244f0484fd552971d0324fecd1ac9fcf355",
+    "outflows": "ed6b05c40369cfeeff81c08c8dd50ce187131c2d",
+    "powerful outflows": "ed6b05c40369cfeeff81c08c8dd50ce187131c2d",
+    "geometrical factor, f": "4ec53328a89eddc8c0accf7f81c494eb944c7a73",
+    "continuum luminosity": "acae11cf85e7496e2231121485a88b83a49d3ff0",
+    "luminosity of the continuum": "acae11cf85e7496e2231121485a88b83a49d3ff0",
+    "optical/ultraviolet": "65c907a64f3eb282824775d1154685fcf418d856",
+    "ultraviolet": "65c907a64f3eb282824775d1154685fcf418d856",
+    "optical": "65c907a64f3eb282824775d1154685fcf418d856",
+    "secondary indicators": "5a2efb8fb72b8451ca56d2e5c95b3738242aeb95",
+    "quasars": "1a5379e980a4e7645e9ef4e63bf598cfde35f1a4",
+    "mbh mass": "4d829e373044b22e3542df1a686a6913038e3209",
+    "milky way": "5838cacb6d830000b495c5d78ced9893e7861d52",
+    "galactic center": "5838cacb6d830000b495c5d78ced9893e7861d52",
+    "water maser-based measurements": "657cc878212cbab53892861d38850c37d906ba8d",
+    "stellar dynamics": "d307339f01c4ed8a4e789cb94c5c37bc46fabd41",
+    "gas dynamics": "fbf77838ca6e1f05fa76c3db06345e745bca85d3",
+    "factor of about three to five": "58bcc1dc0aa1ca0a7b5abc9fe55fa283b6ae155d",
+    "factor of a few": "58bcc1dc0aa1ca0a7b5abc9fe55fa283b6ae155d",
+    "mbhs obey the same scalings with the hosts derived for quiescent mbhs": "c76d3de1de17fdaddaaa9f99454ba52e93f25a83",
+    "empirical relationship between the size of the broad line region and the luminosity of the continuum": "864bf7934c553153db3c24dbbf10e945500a4638"
+  },
+  "entity_keys": {
+    "03afbf935dc7050d0ee558ebb9dd235271753013": [
+      "dark matter",
+      "dark-matter"
+    ],
+    "c87459c146ac5642d37e4c6a62c5f4047007d664": [
+      "cosmic microwave background",
+      "cosmic microwave background observations"
+    ],
+    "5f7c2f4dbb5276f3898a081ccc1e6545987c1117": [
+      "large-scale structure"
+    ],
+    "7676a4f572413e57e9fa555fab22dc9302106f5e": [
+      "baryons"
+    ],
+    "fb0c6bfc0a3dd3057f30923f39df959581bcf339": [
+      "dark energy"
+    ],
+    "569959786920fb294f41e9f2ef5d2300f5cc2742": [
+      "macho",
+      "massive compact halo object (macho) class"
+    ],
+    "4dd08d999fbda705ce2ed45ea4e287ff0e05f149": [
+      "axions",
+      "qcd axions"
+    ],
+    "e4278d03cb1e4b957077d94d91fb5722eb48a4b3": [
+      "lyman-α",
+      "lyman-α forest"
+    ],
+    "761fd7f9e442e566cebd08d0031b8a05aad9f0c7": [
+      "m ≳ 2 kev",
+      "particle mass m ≳ 2 kev"
+    ],
+    "4608fb567fc3e194f86535321236ae6bab3caa6d": [
+      "cross section per unit particle mass σ/m ≲ 1 cm²/g",
+      "σ/m ≲ 1 cm²/g"
+    ],
+    "dfae59df06beb9665e5b5e08a92ec4d99d966c8d": [
+      "galaxy clusters"
+    ],
+    "43a184c2c055dcf725b9bcc8ba06201d5fb6fed1": [
+      "sdssj0946+1006"
+    ],
+    "d34ca03607520a26869ed5bebf96361ac8496acd": [
+      "dark-matter clump of mass ∼ 3 × 10⁹m⊙",
+      "∼ 3 × 10⁹m⊙"
+    ],
+    "4709e554486c9d0b46d08126835bdc48102e6204": [
+      "milky way dwarf galaxies",
+      "the milky way dwarf galaxies"
+    ],
+    "8c3c01313a3d4d02bcba517c07f74ef21cfb8a8c": [
+      "half-light radii of ∼ 30 − 800 pc",
+      "∼ 30 − 800 pc"
+    ],
+    "1f67534c520b37a2090cf8da642b22db875dd41a": [
+      "contain ∼ 10⁶ − 10⁸m⊙ of dark matter",
+      "∼ 10⁶ − 10⁸m⊙"
+    ],
+    "78aed02d07a4989d86a6e12e284388df7d97b970": [
+      "mass-to-light ratio ϒ1/2 ∼ 10 − 4000ϒ⊙",
+      "ϒ1/2 ∼ 10 − 4000ϒ⊙"
+    ],
+    "7cfb2c36323d1f5948590b9a5e1cc3a02885797b": [
+      "primordial black hole"
+    ],
+    "38f73312d93933bcc068e2c37e013e1533b9c45b": [
+      "weakly-interacting massive particles (wimps)",
+      "wimps"
+    ],
+    "6ced9a3d52e019a6688420c1d5a00f8fd312d6b3": [
+      "m ∼ 100 gev",
+      "particle masses near the weak scale (m ∼ 100 gev)"
+    ],
+    "c2bc352a9688022d6441e49b33d35e0624efdae6": [
+      "wimp annihilation cross section σ_ann",
+      "σ_ann"
+    ],
+    "93b44f19e2a39ac5bd1c9bb05e87938ce66e795d": [
+      "neutralino"
+    ],
+    "7f48b7b23f9ac3580b1514a36753434e145a0a21": [
+      "kaluza-klein (ued) photon",
+      "ued photon"
+    ],
+    "0d728eb0a02647dbbc1d283ee871a6753c7a4d26": [
+      "dark matter comprises ∼ 23% of the universe",
+      "∼ 23%"
+    ],
+    "116c761f698e19a5db1fe303f3d9baec22cd239b": [
+      "baryons constitute only about 4% of the total mass-energy density",
+      "∼ 4%"
+    ],
+    "ceedb305b60df9597ba0712d632e85498f008b67": [
+      "dark energy makes up ∼ 73% of the universe",
+      "∼ 73%"
+    ],
+    "8426ab9e81897f9520e6e099249f794e13bb1245": [
+      "light (sub-kev-mass) particles"
+    ],
+    "13ae0281d332c186c48b08112e86aa2481b07711": [
+      "α and m"
+    ],
+    "47e22caf68d3db9a9d517b7be1ae7003901e8676": [
+      "axions",
+      "qcd axion"
+    ],
+    "cdb6e703d9e7362fad9aa359f81e781bedfc465d": [
+      "strong-cp problem"
+    ],
+    "648b36c604722d5b591b4d18ca5ced23abfe9f00": [
+      "qcd lagrangian",
+      "quantum chromodynamics (qcd) lagrangian"
+    ],
+    "bd2a1a67fd700ad997ba214ff3cd921a078e5818": [
+      "electric dipole moment of the neutron",
+      "neutron electric dipole moment"
+    ],
+    "b93b9ab839b137fd520d7be88188167d893a6cdd": [
+      "coefficient",
+      "coefficient for this term"
+    ],
+    "440715087df27f3d21b0c6e20b930fea1e577977": [
+      "peccei-quinn",
+      "peccei-quinn solution"
+    ],
+    "06bd5c36ec4e82877926ecd1405ca818b19592d9": [
+      "pseudo-nambu-goldstone bosons"
+    ],
+    "a36a37024c9355c841c90d628a2a3e13fefd830d": [
+      "wimps"
+    ],
+    "8b9c5535be4e5e722afa69e0b440f41892610cad": [
+      "non-thermal coherent oscillations"
+    ],
+    "f424672eb1d15bc646165cbd404f9f6bec5acc93": [
+      "light (∼ 10µev)",
+      "mass ∼ 10µev"
+    ],
+    "ee4c12fa4d26a4d44b7807e263a6702a197ad81c": [
+      "gravitinos",
+      "the gravitino"
+    ],
+    "e42d10800e3b452d9a63829643c19af5171c5e6f": [
+      "neutralinos",
+      "supersymmetric neutralinos"
+    ],
+    "205f4bd175706a254c30e84e665a53687d226071": [
+      "mssm",
+      "the simplest supersymmetric extension to the standard model"
+    ],
+    "0b5ea08133dafb6150d1165c2f630a23838d2b18": [
+      "graviton"
+    ],
+    "4904d8e9e9854780b6575acd00deded7f609f175": [
+      "next-lightest supersymmetric particle (nlsp)",
+      "nlsp"
+    ],
+    "5073614fe8b4fc8f242d9963bb77eaf2a9f779f4": [
+      "superwimp",
+      "“superwimp”"
+    ],
+    "0f7e537ec34929fdbe8af4ab5c7b0d01488ecfb8": [
+      "primordial density perturbations"
+    ],
+    "0d898e337eabbbfb883d48652cbd570a786dbbf4": [
+      "sterile neutrinos"
+    ],
+    "121e5bb75d76b42a7d90d9c97ccb51a74455fb27": [
+      "active neutrinos",
+      "electroweak, or active, neutrinos",
+      "νe,νµ,ντ"
+    ],
+    "dfbab6cadb2f7477e015c3ca4b5f4a48d5d35f30": [
+      "small-scale structure",
+      "small-scale structure observations",
+      "smaller-scale structure"
+    ],
+    "01d6d32b390818e2dd6d181a71fbabd6cbe91c2e": [
+      "x-rays from galaxies"
+    ],
+    "34e46b277cb282cd1e991c187d5765e52dd7ccbc": [
+      "dodelson-widrow neutrinos"
+    ],
+    "db9967608aa679bf7a506b3d43e1a018b62cf848": [
+      "born with no momentum"
+    ],
+    "1c8887c3444bff59e003dade8c6832886640f955": [
+      "masses ≲ kev"
+    ],
+    "bb2085b1a65490cb1d805dbf898acbecf64f957a": [
+      "born out of decays at relatively high momentum"
+    ],
+    "4b5b1c31285417a69b064e855360bba867fdcf71": [
+      "electroweakly interacting"
+    ],
+    "4079f34bb977d0d4226076ebee856be1936baa8c": [
+      "small decay probability to an active neutrino and a photon"
+    ],
+    "3c8de6159889493c8843188d9c8960ada8a3a322": [
+      "standard model"
+    ],
+    "c28279727886dad6472998a652767d22e3726f95": [
+      "supersymmetry"
+    ],
+    "bcf2b64ad57edef593d446893a27dd2687aab863": [
+      "wimps"
+    ],
+    "9b45ba3bcc1f73a9295315301273c2ca17f9effc": [
+      "dark photons"
+    ],
+    "db179bc279bccb2221b9d80d42ab350fb9b03ff7": [
+      "squarks"
+    ],
+    "40b73572c971cb1d85ba11b61f81c4e902014b16": [
+      "gluinos"
+    ],
+    "0436a3f5e0d23bc7069d5b08bb4a19cb67a12045": [
+      "quarks"
+    ],
+    "8aceb694dd412b9ac742fbda7f37b62622dfe46f": [
+      "gluons"
+    ],
+    "3f864510623889fd193930c8264397ea95d7a8ea": [
+      "missing energy"
+    ],
+    "2cb171b3c8c025eb5f74371cf5acc68930b721ca": [
+      "large hadron collider",
+      "lhc"
+    ],
+    "c4fff08e3f9ca3ea9a33b802de69c24ca0ae7078": [
+      "produce dark-matter particles using standard-model particles"
+    ],
+    "da2996bc24aa4aed324b3c11b41161fa4f75743a": [
+      "dark sectors",
+      "hidden sectors"
+    ],
+    "12ca2fa033e1d0f45f98b4469f53aec19fcd45b4": [
+      "dama/libra"
+    ],
+    "73a86a3564b3111c514bfe719466db05a6f3bdd2": [
+      "cresst"
+    ],
+    "6282367752b4e42b764b70db9208b422caeef0ae": [
+      "cogent"
+    ],
+    "0a95442a8d5d3168eedd201b44db4d34279d4f94": [
+      "dm-ice",
+      "dm-ice collaboration"
+    ],
+    "4acc3c254fa030bcfc4d91911af957c821833ab0": [
+      "icecube neutrino observatory"
+    ],
+    "014e00721af3353a3066cea8ae3f137efc1989b9": [
+      "xenon100"
+    ],
+    "dc0f013160e37b5e23d0fa3a696925c31f9a5528": [
+      "cdms-ii"
+    ],
+    "82604ee61bb95aeeec9c9bcf22ab957a63f68f2f": [
+      "coupp"
+    ],
+    "089998e92713fa0c20c5375216664f22fbfec71b": [
+      "fermi",
+      "fermi gamma-ray space telescope"
+    ],
+    "57db73b0e0b116371144698d9280e4a4f81778ad": [
+      "h.e.s.s.",
+      "h.e.s.s. telescope"
+    ],
+    "f1e4ce6ff50fda90f30466e0cdc6980fda9426f0": [
+      "admx"
+    ],
+    "a91ddf936a0d1934b200c165090a9940d60c8710": [
+      "apex"
+    ],
+    "225163679c6b102e18aa471d2a0a881657916c49": [
+      "sdss",
+      "sloan digital sky survey"
+    ],
+    "6a76a1cf9180e5146eb7ffc96bb5a67ee9bf44ef": [
+      "wimp model space",
+      "wimp parameter space"
+    ],
+    "5c44e171ec7b522c576aca1217ec66c727c667e2": [
+      "milky way halo"
+    ],
+    "542bd992c6774d884cc2ce19b4e4e879d1e2adc5": [
+      "sun",
+      "the sun"
+    ],
+    "f273e225289995368c78fd0022c404c70ea01e21": [
+      "galaxy clusters"
+    ],
+    "1c78832754ec2b2110b21f3b9134bae8a25e6394": [
+      "dark-matter subhalos",
+      "subhalos"
+    ],
+    "54274ac6a7ae556a2c7a0f86c1a4939143c90f8d": [
+      "omega",
+      "omega explorer mission concept"
+    ],
+    "70ac9ff21951ed13a6035e3d0807b9f459d4a060": [
+      "gamma-ray flux limits"
+    ],
+    "86cdbf08b5a5330ea942b44c605394de92ef600c": [
+      "light arrival-time anomalies",
+      "magnification and light arrival-time anomalies"
+    ],
+    "7613c1e05b9e30abad12b7f92d8ac5d3207df740": [
+      "gamma-ray annihilation in the milky way halo"
+    ],
+    "4190fb5a5751079cbfe8515d9049ac1877effc79": [
+      "annihilation rate"
+    ],
+    "31db8ca352176f9cdb36449d77a35552b701d300": [
+      "a light hidden-sector gauge boson that mixes with photons"
+    ],
+    "c6960dbeb775d773117df602126812fe4a8d1d17": [
+      "decaying dark matter"
+    ],
+    "1d7b03193a4a9322ff881d8eb58698870ccbbf61": [
+      "dark-matter physics"
+    ],
+    "ca79cbcc2ed8384df2757a7b04e434eae5e3b3cf": [
+      "astronomical observables"
+    ],
+    "bbf9cbc2338a62a38ec91c38b9bc971f002f6923": [
+      "galaxy evolution"
+    ],
+    "939558728593e0c28650ca16cbdadb460e6eecd4": [
+      "dark-matter halos"
+    ],
+    "05e3736efed6d2328c55e5f665b9e97c9841aa73": [
+      "matter power spectrum",
+      "measures of the matter power spectrum"
+    ],
+    "7f12c692d346796940d3d50f25fc577fe800939d": [
+      "dark-matter-only simulations"
+    ],
+    "1da670c7e760f1aad43e776e41177da2225099ba": [
+      "galaxy physics in the codes"
+    ],
+    "5e650d0f2acdcd7cfbd4c5ae62f7efb3c97d3a33": [
+      "giant-molecular-cloud-sized regions"
+    ],
+    "1df4d4c1d16c1ce58c1b54b1c3ffee1bf50c8198": [
+      "dark-matter-halo morphologies"
+    ],
+    "ee5ad17d5bc07af775430519c15ae13cd440c313": [
+      "galaxy properties"
+    ],
+    "ca4767e963bc4d24d7bc933c41d8f40ebfa685e3": [
+      "individual dwarf galaxies"
+    ],
+    "624b1e5d5fd2a0cf380c4a6749f3615d9d6edc94": [
+      "predictions"
+    ],
+    "c0c0af7a463eb8e86528f0a93bf84e6ff3865c6d": [
+      "dark-matter-halo evolution"
+    ],
+    "89eb44c8bedf9cb06b94e64690351f1e9999a3be": [
+      "lhc"
+    ],
+    "df146ab0053c50c6f05aee44391ec95bb46dbaac": [
+      "direct-detection experiments"
+    ],
+    "f1f74f0707ecb6923fb419a3dd1b29131085e686": [
+      "neutrino telescopes"
+    ],
+    "ccb1b5b30bbd8078667f7ddbcb61e4b69181cf9c": [
+      "gamma-ray telescopes"
+    ],
+    "c4f786f14114bbe575c1c93d1decfb11fc7a439c": [
+      "giant galaxy surveys"
+    ],
+    "272b767feaab47c1e5c98bad88ddec9ba3a8d3be": [
+      "anomalous scale-dependent growth of structure"
+    ],
+    "605b68dee5092f234305442f1ef541388212c510": [
+      "dark matter is unstable"
+    ],
+    "d491096c238a84da0c7f717725c0914ac0fe952b": [
+      "conventional wimp model",
+      "wimp"
+    ],
+    "549baad3f8ab19751f6bde03b1ea66cfd8f3b2a6": [
+      "omega",
+      "the observatory for multi-epoch gravitational lens astrophysics"
+    ],
+    "9d6580b0e1d11c787209cff91eecca261db5374f": [
+      "suppressed subhalo mass function in lens galaxies"
+    ],
+    "8747f563271ce7fc85351c52e11b5fba0e15e737": [
+      "self-interaction in a hidden-sector model"
+    ],
+    "b0f5757ab8b993bac796a75acce51dfaf6ee9b18": [
+      "the largest scales of the universe"
+    ],
+    "5f4e7f2ebcb7ba12776865f03618912d550bbc4d": [
+      "cdm",
+      "stable cdm"
+    ],
+    "3af02e6a169b132aedb8012d587dae66b8b0d31c": [
+      "cored dark-matter halos",
+      "dark-matter halos ... look somewhat cored"
+    ],
+    "5c4bab5a4f9da130f2226bc7495721b9c4882936": [
+      "astronomical observations"
+    ],
+    "7962153bb02a9e9055e5314ddd2098e0c4d148df": [
+      "new, massive, neutral particle at the lhc (stability and whether it is all the dark matter)"
+    ],
+    "a8b58913373035dad2b2bf3bcf499ca1ee74d2c0": [
+      "massive black holes",
+      "mbh",
+      "mbhs"
+    ],
+    "17ce7046628fb4c69b1bd1718c5d22dc8cbee843": [
+      "stellar black holes"
+    ],
+    "a589b314a157b6bd9146ec4d8cf920a66e9d3369": [
+      "ngc 4395",
+      "the dwarf galaxy ngc 4395"
+    ],
+    "7dd5a4f4a313d1a930e181c2eeb507b28effe53e": [
+      "the milky way"
+    ],
+    "04db9e7d4209bd4cd3b37826f72a0625d2081901": [
+      "active galactic nuclei"
+    ],
+    "f36c915b676a4a77967adf46f538135e3975c0f6": [
+      "first proto-galaxies",
+      "the first proto-galaxies",
+      "these first proto-galaxies"
+    ],
+    "11deb6fff22f27743623c83583a3fd1645afb972": [
+      "in the standard picture",
+      "the standard picture"
+    ],
+    "002e52651774cec33473c43cd2442e7d206242c7": [
+      "cold dark matter"
+    ],
+    "82b8254116652f73dcbcd81f652dafc1d12ff309": [
+      "molecular hydrogen"
+    ],
+    "daef299dc48273021025ec8370068dc5e7c3a9b4": [
+      "slow subsonic contraction of the gas cloud",
+      "the slow subsonic contraction of the gas cloud"
+    ],
+    "2b4e28209644432aba30a7096aa25801e521fe53": [
+      "masses in the range of tens of millions to a few billion m⊙",
+      "tens of millions to a few billion m⊙"
+    ],
+    "0b7b79147a2f7a6353b3e6e951d04135fa561c9c": [
+      "a few hundred thousand m⊙"
+    ],
+    "50bdfe475cfc56beeca2c3859457f6c1262190f9": [
+      "roughly 10 m⊙ and above"
+    ],
+    "b9498c3fb732c9977f5de6f6dc6683776c1b2838": [
+      "roughly 250 m⊙"
+    ],
+    "d1b7d7dcf6b09ce10862e1c6e5f132c1838f05b0": [
+      "a mbh of ~100 m⊙",
+      "~100 m⊙"
+    ],
+    "ad81911ecc5b130bfb004530015ad1ccf892bd06": [
+      "baryons contributing up to a 15% level",
+      "up to a 15% level"
+    ],
+    "debc86aebea17e2508b27a957d33f705241f86ec": [
+      "the first generation of stars",
+      "the first stars"
+    ],
+    "0b380f9780edc121b77eefc424e4d03b11079c02": [
+      "their host galaxies"
+    ],
+    "854c34a47d3cf572ef5533ea1503b80eeea0d673": [
+      "galaxies"
+    ],
+    "bdf08cad52fe777b1e1c91c49cea945e81312d8f": [
+      "massive black holes",
+      "mbh",
+      "mbhs"
+    ],
+    "96d7fd5fc5e79ce562ece59411964e9db35b11ac": [
+      "proto-galaxies"
+    ],
+    "262529a3a1fc0931d45bdc8a850cd58b67fce137": [
+      "gas",
+      "gaseous component"
+    ],
+    "838bca2896be68d357c7227fad600eb9323b4573": [
+      "rotational support"
+    ],
+    "9d7f3631ab696f06dfcf454e0e5023519ea8ecfa": [
+      "gas instabilities",
+      "gravitational instabilities"
+    ],
+    "08d7dd566f5cac72ee3861a1fd70d39fb97a19a1": [
+      "mbh seed",
+      "seed"
+    ],
+    "09f968250d3c7e69bdd656bbe213f4e509f08cd7": [
+      "supermassive star"
+    ],
+    "7bc3fb28e93450b8690f010ebb0a90348cc3a0e1": [
+      "thermonuclear time scale",
+      "~2 million years"
+    ],
+    "ca3b0751c5ee3ead2e7fa03011336ed83428e328": [
+      "black hole of a few tens of m⊙"
+    ],
+    "dfacbabf076f9c873eabc6066c3f307c5912c6c0": [
+      "quasi-star"
+    ],
+    "347de1eca9e63f4d91dfde9ddcb97fefb967c063": [
+      "stellar dynamical instabilities"
+    ],
+    "d9e54e69a1676b12515d643577ce5aba820c1193": [
+      "dense stellar cluster"
+    ],
+    "249c8335786ccf9e4b79ae051cf7d2f35fe629f4": [
+      "star-star collisions"
+    ],
+    "ec2eb39e8d1c89c077f6b55b9eae1ce6598ad0d7": [
+      "very massive star"
+    ],
+    "2d8374cf3c6b304a484ed0485e4b5094f93e00fb": [
+      "content of heavy elements",
+      "heavy elements",
+      "metals"
+    ],
+    "23f8dc0f2b14d30c8f47bcf72edb6b155e121d22": [
+      "gravitational wave instruments"
+    ],
+    "40eb6f807b7538ef7d87251d0cfab0b7eb10820d": [
+      "millihertz frequencies"
+    ],
+    "f3a83bc48f0cb55c065b0afede1ccc8d4fb6a8fb": [
+      "first mbhs",
+      "first mbhs in the early universe"
+    ],
+    "6488596a9020934b6c8dd776912a7589e8f97e0b": [
+      "lowest-mass mbhs"
+    ],
+    "ff282751198751f04900361494037aef107ac95e": [
+      "gas accumulation"
+    ],
+    "747f8b833323e4680bd54d2c9b4665ca2639c641": [
+      "core collapse"
+    ],
+    "d1ab293b90020cadc400997d9d0af582367e6e2f": [
+      "black hole of up to 10% of the mass of the quasi-star"
+    ],
+    "c92d23591b579cbd4c75180d55601b7da42afc0c": [
+      "central region"
+    ],
+    "bcb1c23d3d9b11e645042071407571075225e132": [
+      "black hole"
+    ],
+    "1c3d9ff820fa5ae33c0999334e24e6f527d84d12": [
+      "very massive star losing most of its mass in powerful winds"
+    ],
+    "1a5379e980a4e7645e9ef4e63bf598cfde35f1a4": [
+      "quasars"
+    ],
+    "dd575c322a36f2244077600a43ff56d48ad20cbb": [
+      "ulas j1120+0641"
+    ],
+    "431b1ac4d8741a7da2a7b19d6f554370e409ce0c": [
+      "critical luminosity",
+      "eddington limit",
+      "eddington luminosity"
+    ],
+    "467e96c0553e177a2f1dc2ecb4b4c34505c5d0b7": [
+      "canada-france high-redshift quasar survey"
+    ],
+    "cd76b42a0f6126730c0dfa2084b9da2f4154d342": [
+      "cold molecular gas"
+    ],
+    "655b30892c1c015b9a040bd0b5106f5cdbbaf896": [
+      "submillimeter wavelengths"
+    ],
+    "948ec3e369b63c4306327ca8ebb87f2d5eda490c": [
+      "near-infrared part of the spectrum"
+    ],
+    "055d07ccf46f565b0e5948e57822a8f4c6328c04": [
+      "accretion"
+    ],
+    "962ea98abed9f1cd4169703d152aed54c600ae6c": [
+      "feedback effects from stars and the quasar",
+      "mbh feedback"
+    ],
+    "b8f77e88862e2503c10bd85d7118c6c30132fa5a": [
+      "recent simulations"
+    ],
+    "c5083834866f61a437743a3f2a34e740443a6d56": [
+      "highest peaks of the cosmic density field",
+      "the rarest and highest peaks of the cosmic density field"
+    ],
+    "270a028ff91cd1346c382c1ba9ccf2100b431c33": [
+      "maximum growth of mbhs"
+    ],
+    "82951e5dc229134d61acd41981a5a3b4e0260eac": [
+      "the constraints"
+    ],
+    "c383a35744ea572235bd7b0d4c553b1de6b2c9b5": [
+      "limiting luminosity",
+      "luminosity"
+    ],
+    "54cea48b88ba8f98967237791d16bc06eab20308": [
+      "mass of 2 billion m⊙"
+    ],
+    "71220760e6d9d90faf4c19c4f559df5f32c39f9a": [
+      "12.9 billion years"
+    ],
+    "7ba73c28f72434547b226108ef2933b90cbdca5a": [
+      "mbh powering ulas j1120+0641"
+    ],
+    "79f379f8f9729dfafe3566a949bacb350c01c584": [
+      "luminous, accreting mbhs"
+    ],
+    "7a3f1e2421f340d315235879fdcc3d9994f0433c": [
+      "gas is pushed away"
+    ],
+    "8bfc36667dd97e52a020a71b44fd4e2901f40832": [
+      "simulations and studies that focus on the detailed physics of feedback near the mbh"
+    ],
+    "9deda3bad3cf99b384db8a258b9378d00c2b4634": [
+      "mbh feedback strongly affects the gas supply"
+    ],
+    "d9af03312cd496637eee4089c58886cb6700a9a6": [
+      "galaxies"
+    ],
+    "9e0a83f258f186a1ec39694f25f3fd008505ceeb": [
+      "super-eddington",
+      "super-eddington flows",
+      "super-eddington rates"
+    ],
+    "159d52ee15790effbb9c56dc03e0a3558ebc6ac2": [
+      "collimated jets",
+      "jets"
+    ],
+    "0a90bc5bdd7316d6c9c934835d98a7a64e304467": [
+      "winds"
+    ],
+    "705f94d020a0b26f9153345e118ad2ae51f48d03": [
+      "centers of today's galaxies",
+      "centers of today’s galaxies"
+    ],
+    "3f71fa5e9d36aa95a0cd9fc3a950ad83cf734b45": [
+      "10^7 to 10^9 m⊙",
+      "mass range of 10^7 to 10^9 m⊙"
+    ],
+    "69c37e730c274315d05c09b0f8291c2bd0192be0": [
+      "1/1000 of the host galaxy bulge",
+      "weighing about 1/1000 of the host galaxy bulge"
+    ],
+    "d82777818377cc842540c3a2d92ee29d78c931db": [
+      "about 65 galaxies",
+      "sample of about 65 galaxies"
+    ],
+    "4446faa3acc86d0dc6281ce7a4c7186becb815f9": [
+      "galaxy merger",
+      "merger between two similar size galaxies"
+    ],
+    "7a0df4dc75907365ed75d2f0aaa0bafe71189d94": [
+      "bulge formation",
+      "formation of galaxy bulges"
+    ],
+    "16046fa09dc2469dc21c5a2ed3eb7a5ad69a4d9f": [
+      "dark matter"
+    ],
+    "4ac6b830537a43163f79e51a5fb1515f4f43565e": [
+      "dark matter halo",
+      "halo"
+    ],
+    "ef3f25d5b8a81ed7dd1d4e4c90fdbb49cde16fa2": [
+      "dynamics of gas and stars"
+    ],
+    "0006118a52c8d59124037de9d871ba7c00d89427": [
+      "growth rate",
+      "mbh growth rate"
+    ],
+    "cb5b4d2e90642cd9a5d35a42009c72e99cc6d97e": [
+      "luminosity"
+    ],
+    "f990af89971367dc2f6a35bbdc32209d20639d71": [
+      "velocity dispersion"
+    ],
+    "87e6c401403ec1f5e7acc7d7649ec68295f6582a": [
+      "binding energy of the galaxy"
+    ],
+    "9ba5b1661fc8e3fdae589616648b948a8645f05f": [
+      "number of globular clusters"
+    ],
+    "78b241061552e99058b688507c0fc2f5984a7a1b": [
+      "cosmic downsizing"
+    ],
+    "c835a12bfa9bff37d8940f526b3abe35ffc792cb": [
+      "excess radiation trapped by the gas",
+      "radiation trapped by the gas"
+    ],
+    "8c6d9848c22fdd205d08d774a5b74622ec8c4e5d": [
+      "today’s mbh population explained with relatively modest accretion rates"
+    ],
+    "a62540942b5db9e945e3da2eda1637685cc0dc11": [
+      "feedback",
+      "feedback from active galactic nuclei"
+    ],
+    "05f6fd9063fae0b8cf9893aaa70ddf8159c2728e": [
+      "bulges"
+    ],
+    "016c87fd24d513dd0c7d8b90b2cc27ff4ed4e7d3": [
+      "frequency of galaxy mergers"
+    ],
+    "de67cdc6803b050b797d4ce60179b8724d015215": [
+      "black hole",
+      "black holes",
+      "massive black hole",
+      "massive dark object",
+      "mbh"
+    ],
+    "7208ae3408722135e7c9e2e966b74773bba25ae1": [
+      "galaxy",
+      "host galaxy",
+      "hosts"
+    ],
+    "f65efd4f35a19848dd7de0b1c1d189027cb55e60": [
+      "radiative and kinetic energy"
+    ],
+    "164a683a6b6763e9c23fb78695a8b5d8043bbe02": [
+      "gas"
+    ],
+    "dd2e2b9e76e91384e71b7d429ad696f51bb284b2": [
+      "star formation"
+    ],
+    "ed6b05c40369cfeeff81c08c8dd50ce187131c2d": [
+      "outflows",
+      "powerful outflows"
+    ],
+    "1acdef00c8f11d694f29b1f84c9e68d6f4687986": [
+      "mbh-regulated hypothesis"
+    ],
+    "0c8c7980812721fd9ac92638290c898673c1b988": [
+      "galaxy-regulated hypothesis"
+    ],
+    "6377bcc84f962648f4654bf4fd7774375d82d5ef": [
+      "theoretical models"
+    ],
+    "20accd058e461c32fc9e72494da5b0e922bc7623": [
+      "galaxy mergers",
+      "mergers"
+    ],
+    "ca9267b6c0ce1f63b39cac83a09ee1e86e74a735": [
+      "bulge"
+    ],
+    "ce49f62b968ef76ea836d9778a7f5789b1526f17": [
+      "global black hole growth rate"
+    ],
+    "f92026a5831ae7a8db7acd9aac4153d89082f422": [
+      "cosmic star formation rate"
+    ],
+    "aa17c27a5f03a9f354c1ced00c0accf973ddef44": [
+      "moderate nuclear activity"
+    ],
+    "6b0306edf906fb883ebecf8905c6caa208e95e4f": [
+      "normal star-forming galaxies"
+    ],
+    "5d47498e3d02f537fe5d4011b87a57ace5716ff4": [
+      "internal dynamical instabilities"
+    ],
+    "f9fdff7980074ebf587816d49f48baeb828885fa": [
+      "discs",
+      "galaxy discs"
+    ],
+    "2c91dc83d9acdc2b0b534990256d0a43789271d5": [
+      "filaments",
+      "filaments in the cosmic web"
+    ],
+    "7556d0fcfee4cdfc17e9c0e162a37b8498a94570": [
+      "active galactic nuclei",
+      "agn"
+    ],
+    "a6a586f38c7ee85e960272e9cf9c20c37aa10354": [
+      "quasar"
+    ],
+    "514cb9267b633639ffd4799797f152b48b99a7f1": [
+      "total stellar mass"
+    ],
+    "61b7911cd3e997b6b4b4a45fe858845668c90ce6": [
+      "limiting mass",
+      "mass"
+    ],
+    "4f1633c4fac77f4c5691b6fd32667b8625187bba": [
+      "black hole dominance"
+    ],
+    "96852af04c929b7065dbda1e7873dbb17b954113": [
+      "idealized simulations",
+      "idealized simulations of galaxy mergers",
+      "simulations of galaxy mergers"
+    ],
+    "bdd7868696cb79d7b7c4e9e4af92a11422f2b488": [
+      "large-scale structure",
+      "large-scale structure of the universe"
+    ],
+    "a4e3be13adb6f13914c5910f690fe62805960c60": [
+      "sub-light-year scales"
+    ],
+    "642ff88309326c96ac3fca1ea8e1f8a94b37ff2a": [
+      "time scales",
+      "time scales over which feeding and feedback occur"
+    ],
+    "806a6853f559144d8198e91f3995336b5ec15c8e": [
+      "hubble time"
+    ],
+    "29ab09875ca4a7d4d04f60fffd7f7e82461551f9": [
+      "powerful feedback"
+    ],
+    "f9be10b24a5bfb4715e7aa8f0c152d120dff6b5d": [
+      "mbh activity"
+    ],
+    "4a9071d077e37e9bf2a8213f500f7c6af9068e3b": [
+      "mbhs in distant active galactic nuclei"
+    ],
+    "2ea56d7327fc64856d5da51606076cd4d85542c7": [
+      "relationship between mbh and total stellar mass in faraway galaxies"
+    ],
+    "8a44dd83030b59febb9d1cceff3515e2833f4915": [
+      "correlation between mbhs and bulges"
+    ],
+    "3000261150278dfa2b7ab148c5564c004c1d904f": [
+      "measuring bulge or galaxy mass"
+    ],
+    "125559b5cd57878ba0c05f17e48a0c9f98335ad4": [
+      "hubble space telescope"
+    ],
+    "3f5c02f3bb4987a63fcc517a5453760ff48ca540": [
+      "chandra"
+    ],
+    "efc9284ca6e9b1602ad25d5dc17d8db21ad0b94a": [
+      "newton",
+      "x-ray multi-mirror mission–newton",
+      "xmm-newton"
+    ],
+    "6027e6e7e022c46a62c25a313b6c7a7bd4992c59": [
+      "swift"
+    ],
+    "b2c7bce9cc8adf6f009163b752e7eca7569961a8": [
+      "fermi"
+    ],
+    "d4051768ecfcad98216b8958711cf02b97832075": [
+      "expanded very large array"
+    ],
+    "bf6a851155924b7eb0e8d1c2c4e657d027ed6526": [
+      "alma",
+      "atacama large millimeter array"
+    ],
+    "7dae5fd62c380cd1ac297dbf3367eb5dcaf81946": [
+      "euclid"
+    ],
+    "9c1b3cb633476a0bfce8b2b390ddcd8615e7c768": [
+      "james webb space telescope",
+      "jwst"
+    ],
+    "5838cacb6d830000b495c5d78ced9893e7861d52": [
+      "galactic center",
+      "milky way"
+    ],
+    "289bdf92a7ad06abe24bf70f34d0bd2171668e47": [
+      "ngc 4258"
+    ],
+    "4d88cc4f4cca8f8cbfda1a20e31865d427cf7deb": [
+      "keplerian potential"
+    ],
+    "485e72a30f042023c7eb5351cecafb150f54a1e5": [
+      "dark mass of 4 million solar masses"
+    ],
+    "837fc887fbf23b2b0145de1953ff18293a8205b6": [
+      "proper motions",
+      "proper motions of single stars"
+    ],
+    "f6380a06787b5e2e49d3bee16908c1826b27272c": [
+      "stellar dynamical measurements"
+    ],
+    "1bb91b0d92930cadf9e05a9e1ad979c6881d1b25": [
+      "direct gas dynamical measurements",
+      "gas dynamical measurements"
+    ],
+    "cfcead5fb8ca3750888311bce031664e096e35bc": [
+      "masers",
+      "water masers"
+    ],
+    "5706b1cdf7b5e38fc6bb9fad66b2393418d0bb3f": [
+      "accretion discs",
+      "accretion disk"
+    ],
+    "f6a5988766ffa9c736bb2bf45bccb0ee022475e8": [
+      "m(r)"
+    ],
+    "9e8e8b7581b0d98f333838c58d98b482ddf9d332": [
+      "interplay between star formation and mbh feeding"
+    ],
+    "d48b2d88e46af500d998ce8e0ab379d2e4b2f4e2": [
+      "orbits"
+    ],
+    "2d4b3c6bbdc8e3406f5103f94da56dc8fa55a3aa": [
+      "measures of rotation of water masers"
+    ],
+    "4d829e373044b22e3542df1a686a6913038e3209": [
+      "mbh mass"
+    ],
+    "1027024ea33af0bc1928dcfe45215ef1e480cdcb": [
+      "broad emission lines"
+    ],
+    "67abb0c6d22f64c85a126211510e1bcf989c6cd3": [
+      "broad line region"
+    ],
+    "ebef783a7fd233b894c06ee6c683ef2d8e8500af": [
+      "reverberation mapping"
+    ],
+    "b2c99c6dca728b906c9b71a4de252a3150dc5d8b": [
+      "size, r"
+    ],
+    "09fbb56171439ed0616938284037d313fcdfb4d4": [
+      "rotation speed, v"
+    ],
+    "5be4ce27540db49fbd77f943bce4b78916fe53d8": [
+      "width of emission lines"
+    ],
+    "3a1d7e85e93b930cac864e630583873f64ed41d0": [
+      "doppler shift"
+    ],
+    "e816d244f0484fd552971d0324fecd1ac9fcf355": [
+      "inflows"
+    ],
+    "4ec53328a89eddc8c0accf7f81c494eb944c7a73": [
+      "geometrical factor, f"
+    ],
+    "acae11cf85e7496e2231121485a88b83a49d3ff0": [
+      "continuum luminosity",
+      "luminosity of the continuum"
+    ],
+    "65c907a64f3eb282824775d1154685fcf418d856": [
+      "optical",
+      "optical/ultraviolet",
+      "ultraviolet"
+    ],
+    "5a2efb8fb72b8451ca56d2e5c95b3738242aeb95": [
+      "secondary indicators"
+    ],
+    "657cc878212cbab53892861d38850c37d906ba8d": [
+      "water maser-based measurements"
+    ],
+    "d307339f01c4ed8a4e789cb94c5c37bc46fabd41": [
+      "stellar dynamics"
+    ],
+    "fbf77838ca6e1f05fa76c3db06345e745bca85d3": [
+      "gas dynamics"
+    ],
+    "58bcc1dc0aa1ca0a7b5abc9fe55fa283b6ae155d": [
+      "factor of a few",
+      "factor of about three to five"
+    ],
+    "c76d3de1de17fdaddaaa9f99454ba52e93f25a83": [
+      "mbhs obey the same scalings with the hosts derived for quiescent mbhs"
+    ],
+    "864bf7934c553153db3c24dbbf10e945500a4638": [
+      "empirical relationship between the size of the broad line region and the luminosity of the continuum"
+    ]
+  },
+  "fuzzy_linking": true,
+  "fuzzy_threshold": 0.92
+}
